@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "betledger",
+  "version": "${version}",
+  "name": "BetLedger",
+  "description": "Client-side payment/bet tracker with sessions, graphs, calendar, rakeback, HUD and big-payment confirmation.",
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.betledger.BetLedger"] },
+  "depends": { "fabricloader": ">=0.17.0", "minecraft": "~1.21.11", "fabric-api": "*", "java": ">=21" }
+}

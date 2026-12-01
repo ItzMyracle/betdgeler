@@ -1,0 +1,6 @@
+{
+  "key.category.betledger.main": "BetLedger",
+  "key.betledger.open": "Open BetLedger",
+  "key.betledger.tracking": "Toggle tracking on/off",
+  "key.betledger.hud": "Toggle HUD bar"
+}
